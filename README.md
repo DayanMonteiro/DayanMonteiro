@@ -61,7 +61,8 @@ Ignite ReactJs
 Docker na prática - Full Cycle
 <br />
 <br />
-![Docker-FullCycle](https://github.com/DayanMonteiro/Imagens/blob/master/img/perfil/Certificado%20Docker%20na%20pr%C3%A1tica.png)
+![DockerFullCycle](https://github.com/DayanMonteiro/Imagens/blob/master/img/perfil/DockerInPractice.png)
+<br />
 Link: https://fullcycle.com.br/certificado/eb61334c-32d9-4497-92d1-acf3cd40225e 
 
 <br />
